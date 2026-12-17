@@ -1,0 +1,6 @@
+{
+  "schema_version": "1.0",
+  "goal": "Fix and refine: Create src/components/editor/SlideCanvas.tsx with a Framer Motion powered drop zone accepting Block components. Define Block types (TextBlock, ImageBlock, QuizBlock, CodeBlock) in src/components/editor/blocks/. Wire a Zustand store (src/store/deckStore.ts) holding slides[] with addSl",
+  "verify_cmd": "",
+  "files": []
+}
