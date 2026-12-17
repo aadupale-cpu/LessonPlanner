@@ -1,0 +1,6 @@
+{
+  "schema_version": "1.0",
+  "goal": "Read `AGENTS.md` and extend the Milestone 1 codebase with Milestone 2:\n\n1. Build the remaining 4 interactive slide block renderers in `src/components/blocks/`:\n   - `mcq_checkpoint`: clickable option cards with reveal toggle, Champagne Gold/sage correctness states, and animated explanation callout.\n",
+  "verify_cmd": "",
+  "files": []
+}

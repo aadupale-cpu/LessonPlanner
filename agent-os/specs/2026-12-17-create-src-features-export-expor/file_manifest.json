@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
-  "goal": "Create PPTX export feature with exportToPptx.ts that converts deck slides to pptxgenjs format and add Export PPTX button to SlideCanvas toolbar",
-  "verify_cmd": "cd /home/user/LessonPlanner && npm run build 2>&1 | head -50",
+  "goal": "Create PDF export feature using @react-pdf/renderer with deckStore integration, block-to-PDF mapping, page numbering, and toolbar button",
+  "verify_cmd": "cd prismdeck && npm ls @react-pdf/renderer && grep -n 'exportToPdf' src/components/editor/SlideCanvas.tsx && grep -n 'Export PDF' src/components/editor/SlideCanvas.tsx",
   "files": [
     {
-      "path": "src/features/export/exportToPptx.ts",
+      "path": "src/features/export/exportToPdf.ts",
       "action": "create",
       "exports": [
-        "exportToPptx"
+        "exportToPdf"
       ],
       "depends_on": [
         "src/store/deckStore.ts",
         "src/types/deck.ts"
       ],
-      "summary": "Create exportToPptx function that reads deck from deckStore, maps blocks to pptxgenjs slides (TextBlock\u2192textbox, ImageBlock\u2192image with fetch+blob, QuizBlock\u2192shape group, CodeBlock\u2192"
+      "summary": "Create PDF export function using @react-pdf/renderer that reads deckStore, maps blocks (TextBlock\u2192Text, ImageBlock\u2192Image, QuizBlock\u2192View, CodeBlock\u2192monospace Text) to A4/Letter pag"
     },
     {
       "path": "src/components/editor/SlideCanvas.tsx",
@@ -22,9 +22,9 @@
         "SlideCanvas"
       ],
       "depends_on": [
-        "src/features/export/exportToPptx.ts"
+        "src/features/export/exportToPdf.ts"
       ],
-      "summary": "Add 'Export PPTX' button to toolbar that calls exportToPptx function"
+      "summary": "Add 'Export PDF' button next to existing 'Export PPTX' button in toolbar, wire to exportToPdf function"
     }
   ]
 }

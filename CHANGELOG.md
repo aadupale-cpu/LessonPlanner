@@ -70,3 +70,13 @@ Read `AGENTS.md` and `SPEC_SCHEMA.md` first. Build Milestone 1 for PrismDeck:
      -
 - **Inspector:** [G3 EVAL_LOOP · 90/100] PASS [90/100] — Gate verified and diff ready for Ink Mai HITL merge.
 
+## [mai-auto-80792] - 2026-12-17 04:16 UTC
+- **Request:** Create src/features/export/exportToPdf.ts using @react-pdf/renderer that reads deckStore, maps each slide's blocks (TextBlock→Text, ImageBlock→Image, QuizBlock→styled View, CodeBlock→monospace Text) t
+- **Files:** `src/features/export/exportToPdf.ts`, `src/components/editor/SlideCanvas.tsx`
+- **Summary:** Built the PDF export feature for LessonPlanner:
+
+1. **Created `src/features/export/exportToPdf.ts`**: Implements PDF export using @react-pdf/renderer with block mapping (TextBlock→Text, ImageBlock→Image, QuizBlock→styled View, CodeBlock→monospace Text), A4/Letter sizing, page numbering, deck title header, and .pdf download via file-saver.
+
+2. **Modified `src/components/editor/SlideCanvas.tsx`**: A
+- **Inspector:** [G3 EVAL_LOOP · 72/100] WARN [72/100] — Gate passes (dependency installed, button + import wired in SlideCanvas), but diff still doesn't show exportToPdf.ts contents to verify block mapping, A4/Letter sizing, page number
+

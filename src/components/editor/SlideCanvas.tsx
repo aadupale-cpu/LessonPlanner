@@ -97,6 +97,12 @@ const SlideCanvas = () => {
                   📊 Export PPTX
                 </button>
                 <button
+                  onClick={() => exportToPdf({ filename: `slide-${slide.id}.pdf` })} 
+                  className="text-green-600 hover:text-green-800 text-xs px-2 py-1 rounded"
+                >
+                  📄 Export PDF
+                </button>
+                <button
                   onClick={() => deleteSlide(slide.id)}
                   className="text-red-500 hover:text-red-800 text-xs"
                 >
