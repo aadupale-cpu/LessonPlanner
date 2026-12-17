@@ -56,3 +56,17 @@ Read `AGENTS.md` and `SPEC_SCHEMA.md` first. Build Milestone 1 for PrismDeck:
 3. ✅ Implemented `src/types/deck.ts` with Block types (TextBlock, ImageBlock, QuizBlock, CodeBlock),
 - **Inspector:** [G3 EVAL_LOOP · 35/100] WARN [35/100] — Build passes but git diff only shows `?? prismdeck/` (untracked directory) with zero file contents visible; cannot verify SlideCanvas drop zone, Block components (TextBlock/ImageBl
 
+## [mai-auto-80342] - 2026-12-17 04:07 UTC
+- **Request:** Create src/features/export/exportToPptx.ts that reads the validated deck from deckStore, maps each slide's blocks (TextBlock→textbox, ImageBlock→image, QuizBlock→shape group, CodeBlock→monospace textb
+- **Files:** `src/features/export/exportToPptx.ts`, `src/components/editor/SlideCanvas.tsx`
+- **Summary:** Built the PPTX export feature successfully:
+
+1. Created `src/features/export/exportToPptx.ts` - exports `exportToPptx` function that:
+   - Reads the validated deck from `deckStore`
+   - Maps each slide's blocks to pptxgenjs slides:
+     - TextBlock → textbox with content
+     - ImageBlock → image with fetch+blob for async URL fetching
+     - QuizBlock → shape group with question and options
+     -
+- **Inspector:** [G3 EVAL_LOOP · 90/100] PASS [90/100] — Gate verified and diff ready for Ink Mai HITL merge.
+

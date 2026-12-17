@@ -89,12 +89,20 @@ const SlideCanvas = () => {
           >
             <div className="toolbar mb-2 flex items-center justify-between">
               <span className="text-sm text-gray-600">Slide {slide.id.slice(-4)}</span>
-              <button
-                onClick={() => deleteSlide(slide.id)}
-                className="text-red-500 hover:text-red-800 text-xs"
-              >
-                ✕
-              </button>
+              <div className="toolbar flex items-center gap-2">
+                <button
+                  onClick={() => exportToPptx({ filename: `slide-${slide.id}.pptx` })}
+                  className="text-blue-600 hover:text-blue-800 text-xs px-2 py-1 rounded"
+                >
+                  📊 Export PPTX
+                </button>
+                <button
+                  onClick={() => deleteSlide(slide.id)}
+                  className="text-red-500 hover:text-red-800 text-xs"
+                >
+                  ✕
+                </button>
+              </div>
             </div>
             <div className="grid gap-2" style={{ minHeight: '150px' }}>
               {slide.blocks.map((block) => (
