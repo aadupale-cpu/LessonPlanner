@@ -39,3 +39,20 @@ export type
 2. **Zustand store** (`src/store/deckStore.ts`): Created `useDeckStore` with `slides[]` state and actions: `addSlide`, `deleteSl
 - **Inspector:** [G4 CYCLIC_GRAPH · 60/100] WARN [60/100] — Git diff still only shows `git status` output (untracked directories), not actual file contents; cannot verify SlideCanvas drop zone, Block components, Zustand store actions, re
 
+## [task-003] - 2026-12-17 04:05 UTC
+- **Request:** --
+
+### Block 3: Milestone 1 Prompt (Design System & Core Slide Engine)
+
+```markdown
+Read `AGENTS.md` and `SPEC_SCHEMA.md` first. Build Milestone 1 for PrismDeck:
+
+1. Scaffold a Vite + React 19 + Type
+- **Files:** `prismdeck/tailwind.config.js`, `prismdeck/src/styles/dawn-prism.css`, `prismdeck/src/types/deck.ts`, `prismdeck/src/schemas/deckSchema.ts`, `prismdeck/src/utils/ageBandConfig.ts`, `prismdeck/src/store/deckStore.ts`, `prismdeck/src/components/editor/blocks/index.ts`, `prismdeck/src/components/editor/blocks/TextBlock.tsx`, `prismdeck/src/components/editor/blocks/ImageBlock.tsx`, `prismdeck/src/components/editor/blocks/QuizBlock.tsx`, `prismdeck/src/components/editor/blocks/CodeBlock.tsx`, `prismdeck/src/components/editor/SlideCanvas.tsx`, `prismdeck/src/components/editor/SlideCanvas.tsx`, `prismdeck/src/components/editor/SlideCanvas.tsx`, `prismdeck/src/components/editor/blocks/index.ts`, `prismdeck/src/components/editor/blocks/CheatSheetSummary.tsx`, `prismdeck/src/App.tsx`, `prismdeck/src/store/deckStore.ts`, `prismdeck/src/store/deckStore.ts`, `prismdeck/src/store/deckStore.ts`
+- **Summary:** Built LessonPlanner Milestone 1 successfully:
+
+1. ✅ Scaffolded Vite + React 19 + TypeScript + Tailwind CSS app with Framer Motion, Zustand, Zod
+2. ✅ Created `src/styles/dawn-prism.css` with @dawn_prism light-mode tokens (Pastel Sky to Soft Lavender washes, Champagne Gold badges, glassmorphic cards)
+3. ✅ Implemented `src/types/deck.ts` with Block types (TextBlock, ImageBlock, QuizBlock, CodeBlock),
+- **Inspector:** [G3 EVAL_LOOP · 35/100] WARN [35/100] — Build passes but git diff only shows `?? prismdeck/` (untracked directory) with zero file contents visible; cannot verify SlideCanvas drop zone, Block components (TextBlock/ImageBl
+

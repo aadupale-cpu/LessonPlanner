@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dawn Prism Light Mode Tokens */
+:root {
+  --dawn-sky-50: #f0f9ff;
+  --dawn-sky-100: #e0f4ff;
+  --dawn-sky-200: #c0e8ff;
+  --dawn-sky-300: #a0d8ff;
+  --dawn-sky-400: #80c8ff;
+  --dawn-sky-500: #60b8ff;
+  --dawn-sky-600: #40a8ff;
+  --dawn-sky-700: #2098ff;
+  --dawn-sky-800: #1088ff;
+  --dawn-sky-900: #0078ff;
+
+  --dawn-lavender-50: #f5f0ff;
+  --dawn-lavender-100: #e5e0ff;
+  --dawn-lavender-200: #d5c0ff;
+  --dawn-lavender-300: #c5a0ff;
+  --dawn-lavender-400: #b580ff;
+  --dawn-lavender-500: #a560ff;
+  --dawn-lavender-600: #8540ff;
+  --dawn-lavender-700: #6520ff;
+  --dawn-lavender-800: #4510ff;
+  --dawn-lavender-900: #2500ff;
+
+  --dawn-gold-50: #fffaf0;
+  --dawn-gold-100: #fff5e6;
+  --dawn-gold-200: #ffe0cc;
+  --dawn-gold-300: #ffd9b3;
+  --dawn-gold-400: #ffd299;
+  --dawn-gold-500: #ffcb7a;
+  --dawn-gold-600: #ffc55a;
+  --dawn-gold-700: #ffbf3a;
+  --dawn-gold-800: #ffb91a;
+  --dawn-gold-900: #ffb300;
+
+  --background: var(--dawn-sky-50);
+  --card: #ffffff;
+  --border: var(--dawn-sky-200);
+  --muted: var(--dawn-sky-400);
+  --accent: var(--dawn-gold-600);
+}
+
+/* Glassmorphic Card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+/* Pastel Sky to Soft Lavender Washes */
+.sky-wash {
+  background: linear-gradient(135deg, var(--dawn-sky-100), var(--dawn-lavender-100));
+}
+
+.lavender-wash {
+  background: linear-gradient(135deg, var(--dawn-lavender-100), var(--dawn-gold-50));
+}
+
+/* Champagne Gold Badge */
+.gold-badge {
+  background: var(--dawn-gold-100);
+  color: var(--dawn-gold-800);
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* Focus visible states */
+*:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+}
