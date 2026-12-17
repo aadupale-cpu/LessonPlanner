@@ -1,0 +1,6 @@
+{
+  "schema_version": "1.0",
+  "goal": "# AGENTS.md: PrismDeck Rules\n\n## Product Goal\nBuild PrismDeck, an offline-first web presentation and interactive lesson builder for educators teaching ages 2 to adult (kindergarten STEAM, primary English, secondary science/math, and adult tutoring).\n\n## Tech Stack\n- React 19, TypeScript (strict), Vi",
+  "verify_cmd": "",
+  "files": []
+}
